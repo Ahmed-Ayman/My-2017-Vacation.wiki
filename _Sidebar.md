@@ -6,6 +6,6 @@
 3. Jquery.
 4. intro to JS.
 
-#Udacity Full stack
+# Udacity Full stack
 
 # Python and the Data Science.
