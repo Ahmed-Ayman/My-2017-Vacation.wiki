@@ -21,6 +21,32 @@ var Car = function() {
 hunday.company="hunday"
 `
 
+### private props
+
+```java script
+
+var Bike = function() {
+// private prop
+  var gear;
+  
+  this.setGear = function(gearNumber){
+    gear=gearNumber;
+  };
+  this.getGear= function(){
+    return gear;
+  };
+};
+var myBike = new Bike();
+
+```
 then you can pass any args to the function.
 say I need a custom number of wheels.
+## iterate over arrays
+```javascript
+ 
+var oldArray = [1,2,3,4,5];
+var newArray = oldArray.map(function (x){
+  return x+3;
+});
 
+```
