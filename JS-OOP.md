@@ -50,3 +50,22 @@ var newArray = oldArray.map(function (x){
 });
 
 ```
+## accumlation 
+
+``` javascript
+//the sum of the array elements
+singleVal = array.reduce(function(previous,current){
+  return prev+current;
+});
+```
+``` javascript
+
+var oldArray = [1,2,3,4,5,6,7,8,9,10];
+//creates a new array with the returned values
+var newArray = oldArray.filter(function(x){
+  return !(x >5); // 1 2 3 4 5
+});
+```
+## [Sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) 
+
+## then it the reverse() ,concat() functions.
