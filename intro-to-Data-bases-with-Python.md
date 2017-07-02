@@ -25,4 +25,29 @@ here are some notes from [the course](https://classroom.udacity.com/courses/ud19
 
 - to check equality  we need just one equal mark.
 - conditions : `where not (col1 ='x' and/or col2 ='y') ; ` less or greater  >=  <= .
-- 
+an example 
+
+``` sql
+The SQL for it
+And here are the SQL commands that were used to create those tables. We won't cover the create table command until lesson 4, but it may be interesting to look at:
+
+create table animals (  
+       name text,
+       species text,
+       birthdate date);
+
+create table diet (
+       species text,
+       food text);  
+
+create table taxonomy (
+       name text,
+       species text,
+       genus text,
+       family text,
+       t_order text); 
+
+create table ordernames (
+       t_order text,
+       name text);
+```
