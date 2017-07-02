@@ -6,7 +6,7 @@ here are some notes from [the course](https://classroom.udacity.com/courses/ud19
 - there has to be some sort of *unique column*.
 - the joins again : we use them to do some aggregation [collection of data according to some criteria].
 
-## data types in SQL
+## [data types in SQL](http://www.postgresql.org/docs/9.4/static/datatype.html)
 ### Text and string types
 * text — a string of any length, like Python str or unicode types.
 * char(n) — a string of exactly n characters.
@@ -22,3 +22,7 @@ here are some notes from [the course](https://classroom.udacity.com/courses/ud19
 * date — a calendar date; including year, month, and day.
 * time — a time of day.
 * timestamp — a date and time together.
+
+- to check equality  we need just one equal mark.
+- conditions : `where not (col1 ='x' and/or col2 ='y') ; ` less or greater  >=  <= .
+- 
