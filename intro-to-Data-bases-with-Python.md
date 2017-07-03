@@ -93,13 +93,15 @@ create table ordernames (
        name text);
 ```
 
-### you can get MAX(column) from table 0- 9  or a-z.
-### you can limit the query ... limit 10;
-### you can order by column ... order by birthdate.  DESC  descending.
-### offset used with a limit to get set of the limited data ... `select name from animals order by name limit 10 offset 20; ` will return the elements from 21 30. 
+#### you can get MAX(column) from table 0- 9  or a-z.
+#### you can limit the query ... limit 10;
+#### you can order by column ... order by birthdate.  DESC  descending.
+#### offset used with a limit to get set of the limited data ... `select name from animals order by name limit 10 offset 20; ` will return the elements from 21 30. 
 limit  : how many to return 
 
 offset : how many to skip.
 
-### mapping:  select species, min(birthdate) from animals group by species;
+#### mapping:  select species, min(birthdate) from animals group by species;
 or group by birthdate. (the minimum)
+
+### count(*) : finding the length
