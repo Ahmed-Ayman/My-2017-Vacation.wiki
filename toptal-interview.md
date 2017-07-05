@@ -5,7 +5,7 @@ I will prepare for it by finishing this [course](https://classroom.udacity.com/c
 
 ### notes..
 
-* the first lesson talked about the Big O notation and the efficiency.
+* the first lesson talked about the [Big O notation](http://bigocheatsheet.com/) and the efficiency.
 * arrays are integer indexed lists.
 * [time complexity](https://wiki.python.org/moin/TimeComplexity).
 * linked list useful for adding and deleting elements.
