@@ -9,3 +9,5 @@ I will prepare for it by finishing this [course](https://classroom.udacity.com/c
 * arrays are integer indexed lists.
 * [time complexity](https://wiki.python.org/moin/TimeComplexity).
 * linked list useful for adding and deleting elements.
+* each linked list has {next : address ox...  | and a value : x}.
+* 
