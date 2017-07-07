@@ -1,13 +1,29 @@
-## (wednesday 5-Julu) today I have passed the first phase of the interview at toptal free lacers website
-and the next phase is a coding test at Codility.
+in the last couple of months .. I was looking for any sort of freelancing jobs that I can do from home..
+I have signed up at [upwork](upwork.com) and got 3 jobs so far  (average 20 $).
 
-I will prepare for it by finishing this [course](https://classroom.udacity.com/courses/ud513).
+then, I found this [article](http://shadandjulia.com/never-use-upwork-ever/) while I was surfing and in another article, he talked about another freelancing website called Toptal.
+instantly I applied for Toptal and found out that they have a little bit different process than any freelancing website.
 
-### notes..
+they do a hiring process for freelancers to check out that they are really qualified to work..also they do some sort of filtration for the clients as well.
 
-* the first lesson talked about the [Big O notation](http://bigocheatsheet.com/) and the efficiency.
-* arrays are integer indexed lists.
-* [time complexity](https://wiki.python.org/moin/TimeComplexity).
-* linked list useful for adding and deleting elements.
-* each linked list has {next : address ox...  | and a value : x}.
-* 
+after applying they told me that the interview will be 4 phases: behavioral, Coding Test, live coding with a software engineer, final project.
+
+I will be sharing here what I have done in each phase.
+
+## (Wednesday 5-July) today I have passed the first phase of the interview, it was pretty nice and friendly with a cool recruiter, we talked using Hangouts and the questions were about getting some information about me and my experience, then she told me that I have accepted andgave me some tips on how to prepare for the next steps, she sent me a coding test on codility.
+
+now I will have two days to take the test and it will be 90 minutes long with 3 programming problems varies in difficulty and Its okay to use any programming language.
+so, that's it!.. wish me luck in the next phase! :)
+
+##  (Fridday 7-July 9 :00 am) .. 
+
+ohooo :fireworks: :smiley:  :v: ..I just passed the coding test phase!.. it was a pretty nice experience, actually and it was about solving 3 problems as I mentioned earlier:  
+1) the first was pretty easy..it took 10 minutes from me .. it's about finding out if just one swap would make the array sorted. (i got 100%).
+2) the second was medium took around 20 minutes.. finding the number of zigzags in a binary tree (my code wasn't efficient, so I got 25%). 
+3) the third was a bit tough for me ..took the rest of the time and finally I just handled some of its test cases with (8% score).
+
+the overall score: 44% .
+ 
+and just after finishing the test, I got an email telling me to get ready for the next phase and to schedule a time to meet with a software engineer.
+
+I chose Friday 14-July, now I will have to start preparing for it!.. wish me luck guys! :smile: 
