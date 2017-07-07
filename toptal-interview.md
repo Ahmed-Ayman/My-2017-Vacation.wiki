@@ -10,12 +10,14 @@ after applying they told me that the interview will be 4 phases: behavioral, Cod
 
 I will be sharing here what I have done in each phase.
 
-## (Wednesday 5-July) today I have passed the first phase of the interview, it was pretty nice and friendly with a cool recruiter, we talked using Hangouts and the questions were about getting some information about me and my experience, then she told me that I have accepted andgave me some tips on how to prepare for the next steps, she sent me a coding test on codility.
+## :calendar:   (Wednesday 5-July)..
+
+ today I have passed the first phase of the interview, it was pretty nice and friendly with a cool recruiter :woman: , we talked using Hangouts and the questions were about getting some information about me and my experience, then she told me that I have accepted and gave me some tips on how to prepare for the next steps, she sent me a coding test on cordiality.
 
 now I will have two days to take the test and it will be 90 minutes long with 3 programming problems varies in difficulty and Its okay to use any programming language.
 so, that's it!.. wish me luck in the next phase! :)
 
-##  (Fridday 7-July 9 :00 am) .. 
+## :calendar:  (Fridday 7-July 9 :00 am) .. 
 
 ohooo :fireworks: :smiley:  :v: ..I just passed the coding test phase!.. it was a pretty nice experience, actually and it was about solving 3 problems as I mentioned earlier:  
 1) the first was pretty easy..it took 10 minutes from me .. it's about finding out if just one swap would make the array sorted. (i got 100%).
@@ -26,4 +28,4 @@ the overall score: 44% .
  
 and just after finishing the test, I got an email telling me to get ready for the next phase and to schedule a time to meet with a software engineer.
 
-I chose Friday 14-July, now I will have to start preparing for it!.. wish me luck guys! :smile: 
+:calendar:   I chose Friday 14-July, now I will have to start preparing for it!.. wish me luck guys! :smile: 
