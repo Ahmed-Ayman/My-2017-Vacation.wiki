@@ -1,7 +1,7 @@
 in the last couple of months .. I was looking for any sort of freelancing jobs that I can do from home..
-I have signed up at [upwork](upwork.com) and got 3 jobs so far  (average 20 $).
+I have signed up at [upwork](upwork.com) and got 3 jobs so far  (average 20 :dollar: ) :moneybag:  .
 
-then, I found this [article](http://shadandjulia.com/never-use-upwork-ever/) while I was surfing and in another article, he talked about another freelancing website called Toptal.
+then, I found this [article](http://shadandjulia.com/never-use-upwork-ever/) :open_mouth:  while I was surfing and in another article, he talked about another freelancing website called Toptal.
 instantly I applied for Toptal and found out that they have a little bit different process than any freelancing website.
 
 they do a hiring process for freelancers to check out that they are really qualified to work..also they do some sort of filtration for the clients as well.
