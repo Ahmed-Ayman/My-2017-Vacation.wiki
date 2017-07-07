@@ -14,6 +14,5 @@
 
 # Python and the Data Science.
 
-
-# others 
-* [toptal](https://www.toptal.com) interview
+# others  
+* [toptal interview] (https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/toptal-interview)
