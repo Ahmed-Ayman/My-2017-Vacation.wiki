@@ -10,9 +10,9 @@ after applying they told me that the interview will be 4 phases: behavioral, Cod
 
 I will be sharing here what I have done in each phase.
 
-## :calendar:   (Wednesday 5-July)..
+##  :calendar:   (Wednesday 5-July)..
 
- today I have passed the first phase of the interview, it was pretty nice and friendly with a cool recruiter :woman: , we talked using Hangouts and the questions were about getting some information about me and my experience, then she told me that I have accepted and gave me some tips on how to prepare for the next steps, she sent me a coding test on cordiality.
+ today I have passed the first phase of the interview, it was pretty nice and friendly with a cool recruiter :woman: , we talked using Hangouts and the questions were about getting some information about me and my experience, then she told me that I have accepted and gave me some tips on how to prepare for the next steps, she sent me a coding test on [Codility](codility.com).
 
 now I will have two days to take the test and it will be 90 minutes long with 3 programming problems varies in difficulty and Its okay to use any programming language.
 so, that's it!.. wish me luck in the next phase! :)
