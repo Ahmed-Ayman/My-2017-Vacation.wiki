@@ -28,3 +28,5 @@ the overall score: 44% .
 and just after finishing the test, I got an email telling me to get ready for the next phase and to schedule a time to meet with a software engineer.
 
 :calendar:   I chose Friday 14-July, now I will have to start preparing for it!.. wish me luck guys! :smile: 
+
+edit : now I've started an intern at Smart Com .. so I will reschedule the interview until the end of this month.
