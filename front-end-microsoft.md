@@ -1,6 +1,9 @@
+
+I already have a good front end experience (as you can see in this repo), but this will be a good chance to be familiar with the standards of the front end development, as well as learning about angular.
+
 summary of the front end program.
 
-the Curriculum will be : 
+the Curriculum : 
 * [ ] Front End orientation.
 * [ ] intro to HTML and JS  
 * [ ] CSS basics
@@ -22,6 +25,6 @@ here I will be writing just some keywords of what I have learned in from the cou
 the lab was about:  checking out HTML5 [compatibility]( http://html5test.com),[where to find the standards] (https://www.w3.org/standards/webdesign/) and [ECMA](http://www.ecma-international.org/publications/standards/Ecma-262.htm).
 standards are important to take consider the compatibility.
 
-* [ ] a
+* [ ] web frameworkd : bootstrap -> responsive mobile first, by twitter devs,css can be tricky,
 * [ ] a
 * [ ] a
