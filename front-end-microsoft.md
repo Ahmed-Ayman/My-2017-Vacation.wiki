@@ -27,7 +27,7 @@ standards are important to take consider the compatibility.
 
 * [ ] web frameworkd : bootstrap -> responsive mobile first, by twitter devs,css can be tricky, jQuery -> to handle cross browser, JS can be tricky,AngularJS --> MVC ,abstract a lot of tasks.EmberJS -> ambitious web apps,release every six weeks,routes,templates. React -> library for UI , not MVC based,the fastest!,Declarative views make your code more predictable and easier to debug, component based.
 
-the lab : invistigating BootStrap, awesome usage of [Bootstrap](http://expo.getbootstrap.com/ ),
+the lab : [plunker](http://plnkr.co), invistigating BootStrap, awesome usage of [Bootstrap](http://expo.getbootstrap.com/ ),
 {{}} are placeholders used to integrate values into a page's HTML through AngularJS.
 * [ ] a
 * [ ] a
