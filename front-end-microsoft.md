@@ -39,7 +39,7 @@ the lab : getting started with CodePen.io
 
 Notes: this course was pretty easy for me since I'm already familiar with all of the concepts, it took from around 2 hours .. let's start the 2nd course now! Ohooo :v: :smile: 
 
-# intro to HTML and JS.
+# 2) intro to HTML and JS.
 started on Saturday 15-July.
 * [ ]
 * [ ]
