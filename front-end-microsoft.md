@@ -33,7 +33,7 @@ the lab : [plunker](http://plnkr.co), invistigating BootStrap, awesome usage of 
 {{}} are placeholders used to integrate values into a page's HTML through AngularJS.
 * [x] Tools and editors : Sublime Code Vim and Emax.
 
-the lab : getting started with CodePen.io 
+the lab: getting started with CodePen.io 
 * [x] getting started with [git](https://git-scm.com/)
 * [x] Hurray! finally finished the course .. and this was just a post-survey.
 
@@ -41,7 +41,7 @@ Notes: this course was pretty easy for me since I'm already familiar with all of
 
 # 2) intro to HTML and JS.
 started on Saturday 15-July.
-* [ ]
+* [ ] intro to HTML : markup means semantic annotation,1989, Tim Berners-Lee in a particle physics lab named CERN, World Wide Web Consortium, Extensible ML (XML : human and machine-readable. ),SGML, HTML5 and the semantic , elements , xmlns attr isn't required, inline elements <headers, img , strong and others> and block elements <body,p,br and many>, mark ,strong , b , i , mark, download attribute in anchors.
 * [ ]
 * [ ]
 * [ ]
