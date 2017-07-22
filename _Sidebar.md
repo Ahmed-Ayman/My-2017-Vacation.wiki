@@ -1,4 +1,3 @@
-# JULY.
 # Free Code Camp. 
 ## Front End Development Certification
 1. HTML & CSS.
@@ -17,4 +16,4 @@
 # Microsoft Professional Program
 * [the first course ](https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/front-end-microsoft)
 # others  
-* [toptal interview] (https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/toptal-interview)
+* [toptal interview](https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/toptal-interview)
