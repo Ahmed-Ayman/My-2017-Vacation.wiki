@@ -22,4 +22,6 @@
 * views : a collection of nodes.
 * taxonomy : refrences.
 * damp and acquia.
+* Putty for ssh on windows.
+
 
