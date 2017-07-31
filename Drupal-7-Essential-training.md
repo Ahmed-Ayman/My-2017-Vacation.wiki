@@ -14,14 +14,19 @@
 
 # Drupal Jurgens : 
 * Core.
-* Module : extension.
+* Module: extension.
 * Theme.
 * Content Type.
 * fields inside the content types.
 * nodes on their own or in views.
-* views : a collection of nodes.
-* taxonomy : refrences.
-* damp and acquia.
+* views: a collection of nodes.
+* taxonomy: references.
+* damp and Acquia.
 * Putty for ssh on windows.
 
+# [my first website](http://ahmed.dev7.webenabled.net).
 
+* breadcrumb trail -> path.
+* you can edit the tool bar -> home-> administration -> structure -> menus -> management.
+* shortcut bar (+) or edit shortcuts (url without overlay)..shortcut sets and who can see what.
+*  
