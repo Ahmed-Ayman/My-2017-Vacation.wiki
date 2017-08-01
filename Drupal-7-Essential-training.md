@@ -29,4 +29,6 @@
 * breadcrumb trail -> path.
 * you can edit the tool bar -> home-> administration -> structure -> menus -> management.
 * shortcut bar (+) or edit shortcuts (url without overlay)..shortcut sets and who can see what.
+# nodes 
+* nodes have fields.
 *  
