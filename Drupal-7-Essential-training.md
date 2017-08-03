@@ -34,4 +34,6 @@
 * nodes visibilty options (front page, menu).
 * appearance
 * tawk.to
+* each content type has a display manager.
+* you can adjust the teaser length (summary or manage display).
 * 
