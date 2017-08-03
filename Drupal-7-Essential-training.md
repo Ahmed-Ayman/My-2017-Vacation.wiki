@@ -31,4 +31,7 @@
 * shortcut bar (+) or edit shortcuts (url without overlay)..shortcut sets and who can see what.
 # nodes 
 * nodes have fields.
-*  
+* nodes visibilty options (front page, menu).
+* appearance
+* tawk.to
+* 
