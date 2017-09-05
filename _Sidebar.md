@@ -17,3 +17,5 @@
 * [the first course ](https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/front-end-microsoft)
 # others  
 * [toptal interview](https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/toptal-interview)
+
+# [Maths Camp ](https://github.com/Ahmed-Ayman/My-2017-Vacation/wiki/Maths-Camp-2017)
